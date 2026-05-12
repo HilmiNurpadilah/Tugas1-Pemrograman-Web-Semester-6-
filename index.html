@@ -1,0 +1,311 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <title>CV Hilmi Nurpadilah</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
+  <!-- AdminLTE, Bootstrap, Font Awesome -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/admin-lte@3.2/dist/css/adminlte.min.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free/css/all.min.css">
+
+  <!-- AOS Animation -->
+  <link rel="stylesheet" href="https://unpkg.com/aos@2.3.1/dist/aos.css"/>
+
+  <style>
+    body {
+      background: linear-gradient(135deg, #1d2671, #c33764);
+      font-family: 'Segoe UI', sans-serif;
+    }
+
+    .cv-card {
+      margin-top: 40px;
+      margin-bottom: 40px;
+      border-radius: 20px;
+      overflow: hidden;
+      box-shadow: 0 15px 35px rgba(0,0,0,0.35);
+    }
+
+    .profile-header {
+      background: linear-gradient(135deg, #007bff, #6610f2);
+      color: white;
+      padding: 45px 20px;
+      text-align: center;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .profile-header::before {
+      content: "";
+      position: absolute;
+      width: 220%;
+      height: 220%;
+      background: rgba(255,255,255,0.08);
+      transform: rotate(45deg);
+      top: -70%;
+      left: -60%;
+    }
+
+    .profile-header * {
+      position: relative;
+      z-index: 1;
+    }
+
+    .profile-img {
+      width: 145px;
+      height: 145px;
+      object-fit: cover;
+      border-radius: 50%;
+      border: 5px solid white;
+      margin-bottom: 18px;
+      box-shadow: 0 8px 20px rgba(0,0,0,0.3);
+    }
+
+    .section-title {
+      color: #007bff;
+      border-bottom: 2px solid #007bff;
+      padding-bottom: 6px;
+      margin-bottom: 18px;
+      font-weight: bold;
+    }
+
+    .info-box-custom {
+      transition: 0.3s;
+    }
+
+    .info-box-custom:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+    }
+
+    .skill-bar {
+      margin-bottom: 15px;
+    }
+
+    .skill-bar p {
+      margin-bottom: 5px;
+      font-weight: bold;
+    }
+
+    .progress {
+      height: 20px;
+      border-radius: 20px;
+      overflow: hidden;
+    }
+
+    .progress-bar {
+      font-size: 12px;
+      font-weight: bold;
+    }
+
+    .list-group-item {
+      transition: 0.3s;
+    }
+
+    .list-group-item:hover {
+      background-color: #f4f6f9;
+      transform: scale(1.02);
+    }
+
+    .contact-item {
+      margin-bottom: 14px;
+      font-size: 16px;
+    }
+
+    .contact-item i {
+      color: #007bff;
+      width: 25px;
+    }
+
+    .card-outline {
+      transition: 0.3s;
+    }
+
+    .card-outline:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+    }
+
+    footer {
+      background-color: #f4f6f9;
+      padding: 15px;
+      text-align: center;
+      font-weight: bold;
+    }
+  </style>
+</head>
+
+<body>
+
+  <div class="container">
+    <div class="card cv-card">
+
+      <!-- Header -->
+      <div class="profile-header">
+        <img src="foto.png" class="profile-img" alt="Foto Profil">
+        <h1><b>Hilmi Nurpadilah</b></h1>
+        <p>Mahasiswa Pemrograman Web | Web Developer Pemula</p>
+      </div>
+
+      <div class="card-body">
+        <div class="row">
+
+          <!-- Kolom Kiri -->
+          <div class="col-md-4" data-aos="fade-right">
+
+            <h4 class="section-title">
+              <i class="fas fa-user"></i> Profil
+            </h4>
+            <p>
+              Saya adalah mahasiswa yang memiliki ketertarikan pada bidang
+              pemrograman web, desain antarmuka, dan pengembangan aplikasi
+              berbasis website.
+            </p>
+
+            <h4 class="section-title">
+              <i class="fas fa-address-book"></i> Kontak
+            </h4>
+
+            <div class="contact-item">
+              <i class="fas fa-envelope"></i> hilmipdlh@email.com
+            </div>
+
+            <div class="contact-item">
+              <i class="fas fa-phone"></i> 0891 2345 6789
+            </div>
+
+            <div class="contact-item">
+              <i class="fas fa-map-marker-alt"></i> Indonesia
+            </div>
+
+            <h4 class="section-title">
+              <i class="fas fa-code"></i> Keahlian
+            </h4>
+
+            <div class="skill-bar">
+              <p>HTML</p>
+              <div class="progress">
+                <div class="progress-bar bg-primary" style="width: 90%">90%</div>
+              </div>
+            </div>
+
+            <div class="skill-bar">
+              <p>CSS</p>
+              <div class="progress">
+                <div class="progress-bar bg-success" style="width: 85%">85%</div>
+              </div>
+            </div>
+
+            <div class="skill-bar">
+              <p>JavaScript</p>
+              <div class="progress">
+                <div class="progress-bar bg-warning" style="width: 70%">70%</div>
+              </div>
+            </div>
+
+            <div class="skill-bar">
+              <p>Bootstrap</p>
+              <div class="progress">
+                <div class="progress-bar bg-info" style="width: 88%">88%</div>
+              </div>
+            </div>
+
+            <div class="skill-bar">
+              <p>AdminLTE</p>
+              <div class="progress">
+                <div class="progress-bar bg-danger" style="width: 80%">80%</div>
+              </div>
+            </div>
+
+          </div>
+
+          <!-- Kolom Kanan -->
+          <div class="col-md-8" data-aos="fade-left">
+
+            <h4 class="section-title">
+              <i class="fas fa-graduation-cap"></i> Pendidikan
+            </h4>
+
+            <div class="card info-box-custom">
+              <div class="card-header">
+                <b>Nama Kampus / Universitas</b>
+                <span class="float-right text-muted">
+                  <i class="fas fa-calendar-alt"></i> 2023 - Sekarang
+                </span>
+              </div>
+              <div class="card-body">
+                Program Studi: Teknik Informatika / Universitas Bale Bandung
+              </div>
+            </div>
+
+            <h4 class="section-title mt-4">
+              <i class="fas fa-briefcase"></i> Pengalaman
+            </h4>
+
+            <div class="card card-outline card-primary">
+              <div class="card-header">
+                <h5 class="card-title">Project Web Sederhana</h5>
+              </div>
+              <div class="card-body">
+                Membuat halaman website sederhana menggunakan HTML, CSS,
+                Bootstrap, dan AdminLTE untuk menampilkan data secara rapi
+                dan menarik.
+              </div>
+            </div>
+
+            <h4 class="section-title mt-4">
+              <i class="fas fa-folder-open"></i> Project
+            </h4>
+
+            <ul class="list-group">
+              <li class="list-group-item">
+                <b>Website CV Online</b><br>
+                Membuat CV digital menggunakan AdminLTE.
+              </li>
+
+              <li class="list-group-item">
+                <b>Landing Page Produk</b><br>
+                Membuat halaman promosi produk sederhana.
+              </li>
+
+              <li class="list-group-item">
+                <b>Dashboard Admin</b><br>
+                Membuat tampilan dashboard menggunakan Bootstrap.
+              </li>
+            </ul>
+
+            <h4 class="section-title mt-4">
+              <i class="fas fa-star"></i> Hobi
+            </h4>
+
+            <p>
+              Coding, desain web, membaca artikel teknologi, dan belajar hal baru.
+            </p>
+
+          </div>
+        </div>
+      </div>
+
+      <footer>
+        © 2026 Hilmi Nurpadilah
+      </footer>
+
+    </div>
+  </div>
+
+  <!-- Script -->
+  <script src="https://cdn.jsdelivr.net/npm/jquery@3.6/dist/jquery.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@4.6/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/admin-lte@3.2/dist/js/adminlte.min.js"></script>
+
+  <!-- AOS Script -->
+  <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+  <script>
+    AOS.init({
+      duration: 1000,
+      once: true
+    });
+  </script>
+
+</body>
+</html>
